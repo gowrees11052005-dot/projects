@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text to speech</title>
+     <style>
+        img{
+            width: 500px;
+            height: 400px;
+        }
+        .main1{
+            width: 40vw;
+            height: 40vh;
+            background-color: rgba(52, 184, 19, 0.438);
+            position: absolute;
+            left: 50vw;
+            top: 20vh;
+            border-radius: 30px;
+           
+        }
+        .main1 form{
+             display: flex;
+            flex-direction: column;
+            align-items: center;
+            
+        }
+        .main1 input{
+            margin: 20px;
+           width: 10vw;
+           height: 3vh;  
+        }
+         ::placeholder{
+            font-size: large;
+            color: black;
+            padding-left: 30px;
+           
+        } 
+
+       
+     </style>
+</head>
+<body>
+    <div class="main1">
+       <form>
+      <input type="text" placeholder="Enter Name" id="name">
+      <br>
+   <input type="text" placeholder="Enter img src" id="source">
+   <br>
+   <input type="text" placeholder="Enter Bio" id="bio">
+   <br>
+   <button onclick="updatebio()"><b>Submit</b></button>
+   </form>
+    </div>
+  
+   <div>
+    <h1 id="h1">Name</h1>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZmg4fA7ZwYx7fB7O3Em3UJzIwJoQwDbDWQw&s" alt="" id="src">
+    <h1 id="h2">Bio</h1>
+</div>
+<script>
+    function updatebio(){
+      let Name = document.getElementById("name").value;
+      let img = document.getElementById("source").value;
+      let Bio = document.getElementById("bio").value;
+      document.getElementById('h1').innerHTML=Name;
+      document.getElementById('src').src = img;
+      document.getElementById('h2').innerHTML = Bio;
+
+    }
+</script>
+</body>
+</html>
